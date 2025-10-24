@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head> </head>
+
+  <body>
+    <h1>Welcome to WebSockets</h1>
+    <button id="WS" ,>Open WS</button>
+    <script>
+      let btn = document.getElementById("WS");
+      btn.addEventListener("click", () => {
+        const ws = new WebSocket("ws://127.0.0.1:8080");
+      });
+    </script>
+  </body>
+</html>
