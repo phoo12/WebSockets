@@ -1,0 +1,8 @@
+WebSocket course %
+open WebSockets/index.html (run index.html)
+open http://localhost:8081 (same as above)
+
+server %
+node app.js (run app.js)
+npm init -y (install package.json)
+npm i websocket --save (install package-lock.json)
